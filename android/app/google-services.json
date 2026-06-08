@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "66531153469",
+    "project_id": "pelaporan-sampah-liar",
+    "storage_bucket": "pelaporan-sampah-liar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:66531153469:android:6c529842ee83f56517bc54",
+        "android_client_info": {
+          "package_name": "com.example.pelaporan_sampah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRduxHm-Bw52QYvJmzY5Gf3tfKNCdLYy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
